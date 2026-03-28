@@ -1,0 +1,7 @@
+# Désactiver l'autosuspend USB pour le Beacon RevH (04d8:e72b)
+
+ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="04d8", ATTR{idProduct}=="e72b", ATTR{power/autosuspend}="-1", ATTR{power/control}="on"
+
+# Désactiver l'autosuspend sur le hub USB Terminus (auquel le Beacon est connecté)
+
+ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="1a40", ATTR{idProduct}=="0101", ATTR{power/autosuspend}="-1", ATTR{power/control}="on"
